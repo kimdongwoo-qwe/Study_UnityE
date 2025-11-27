@@ -2,15 +2,18 @@ using UnityEngine;
 
 public class Study : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
+    public string say = "";
+
+
     void Start()
     {
-        Debug.Log("Hello World!");
+        Debug.Log(this.say);
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 }
